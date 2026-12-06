@@ -1,23 +1,16 @@
-## Hi i'm Carli 👋
+# Hi, I'm Carli 👋
 
-<!--
-**octane21/octane21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on yor GitHub profile.
+### Machine Learning & Data Science Enthusiast
 
-Here are some ideas to get you started:
+### 📊 GitHub Statistics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-### Github Statistic
 <p align="left">
-<a href="https://github.com/octane21">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=octane21&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=octane21&layout=compact&langs_count=8&theme=algolia"/>
-</a>
+  <a href="https://github.com/octane21">
+    <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api?username=octane21&show_icons=true&theme=algolia&include_all_commits=true&count_private=true" alt="Carli's GitHub statistics" />
+    <img height="165" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=octane21&layout=compact&langs_count=8&theme=algolia" alt="Carli's most used languages" />
+  </a>
 </p>
+
+### 📫 Let's Connect
+
+- GitHub: [@octane21](https://github.com/octane21)
