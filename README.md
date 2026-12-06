@@ -1,7 +1,7 @@
 ## Hi i'm Carli 👋
 
 <!--
-**octane21/octane21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**octane21/octane21** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on yor GitHub profile.
 
 Here are some ideas to get you started:
 
